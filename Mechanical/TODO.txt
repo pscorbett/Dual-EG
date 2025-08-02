@@ -1,0 +1,4 @@
+-convert Front Panel Designer project to Inkscape
+-check spacing between PEM blind press-fit standoffs and 3.5mm jacks
+-Switch font to D-DIN
+-Switch powder coating color to Green-U (turquoise-green)
